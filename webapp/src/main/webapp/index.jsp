@@ -1,1 +1,14 @@
-<h1> This is a demo for github copilot </h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>GitHub Copilot Demo</title>
+</head>
+<body>
+    <main>
+        <h1>This is a demo for GitHub Copilot</h1>
+    </main>
+</body>
+</html>
