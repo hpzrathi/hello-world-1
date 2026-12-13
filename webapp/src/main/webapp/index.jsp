@@ -8,7 +8,7 @@
 <body>
 
     <header>
-        <h1>Demo for GitHub Copilot</h1>
+        <h1>Demo for Jenkins</h1>
     </header>
 
 </body>
