@@ -1,5 +1,5 @@
 pipeline {
-    agent jenkins_slave
+    agent { label 'jenkins_slave' }
 
     environment {
         PATH = "/opt/apache-maven-3.9.16/bin:${env.PATH}"
